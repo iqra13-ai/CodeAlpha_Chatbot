@@ -13,6 +13,7 @@ A simple rule-based chatbot written in Python, built for the CodeAlpha Python Pr
 | hello / hi | Hi! |
 | how are you | I'm fine, thanks! |
 | your name | I'm a simple Python chatbot. |
+| python | Python is a programming language. |
 | bye | Goodbye! |
 | anything else | Sorry, I didn't understand that. |
 
